@@ -1,0 +1,20 @@
+{
+    "name": "davefx/wareferry-for-quivo",
+    "description": "Create Quivo shipments, print labels and track parcels from the WooCommerce order screen.",
+    "type": "wordpress-plugin",
+    "license": "GPL-3.0-or-later",
+    "authors": [
+        {
+            "name": "David Marín Carreño",
+            "homepage": "https://davefx.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Wareferry\\Quivo\\": "src/"
+        }
+    }
+}
