@@ -6,7 +6,7 @@ Tested up to: 7.1
 Requires PHP: 7.4
 WC requires at least: 10.0
 WC tested up to: 11.3
-Stable tag: 0.1.2
+Stable tag: 0.1.3
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -60,7 +60,7 @@ Wareferry for Quivo is an independent project. It is not affiliated with, endors
 
 == External services ==
 
-The "More plugins" link at the bottom of this plugin's settings (WooCommerce > Settings > Integration) downloads the list of the author's other plugins from davefx.com (https://davefx.com/plugins.json) when an administrator opens it, at most once a week, with a neutral user agent. Nothing about the site or its users is sent; as with any web request, davefx.com's server receives the IP address of the server making it. Privacy policy: https://davefx.com/en/privacy-policy/
+The "More plugins" link at the bottom of this plugin's settings (WooCommerce > Settings > Integration) lists the author's other plugins from a list included in this plugin; nothing is downloaded. When an administrator opens it, the browser shows those plugins' icons from WordPress.org (ps.w.org), as WordPress's own plugin installer does.
 
 == Frequently Asked Questions ==
 
@@ -93,6 +93,15 @@ Only what is needed to ship an order that goes to Quivo: the recipient's name, c
 Not with Quivo. Quivo's API only estimates the price of a shipping label for a parcel, not the cost of fulfilling an order, so the plugin does not offer an estimate.
 
 == Changelog ==
+
+= 0.1.3 =
+* Pro: fixed a fatal error ("Class WC_Email not found") that could stop the Pro version from loading.
+* On local and development sites, the settings screen and the connection test say when the simulated warehouse is in use and how to turn it off, and its warehouse and service lists are no longer kept after switching to the real API.
+* The "More plugins" list is included in the plugin: nothing is downloaded from davefx.com any more.
+* An order check that finds the same state again no longer adds an order note.
+* The fulfiller assigned to each order line is no longer shown as item meta on the order screen.
+* Pro: the batches panel shows only on products this plugin handles, with a Warehouse column when the batches are in more than one warehouse.
+* Pro: the batch report names variations in plain text.
 
 = 0.1.2 =
 * When the store cancels or fully refunds an order already sent, the plugin asks Quivo to cancel it too.

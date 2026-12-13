@@ -93,6 +93,7 @@ return array(
     'Wareferry\\Quivo\\Premium\\Core\\ExpiryEmail' => $baseDir . '/src/Premium/Core/ExpiryEmail.php',
     'Wareferry\\Quivo\\Premium\\Core\\MigrationPro' => $baseDir . '/src/Premium/Core/MigrationPro.php',
     'Wareferry\\Quivo\\Premium\\Core\\PartialShipmentEmail' => $baseDir . '/src/Premium/Core/PartialShipmentEmail.php',
+    'Wareferry\\Quivo\\Premium\\Core\\PartialShipmentNotifier' => $baseDir . '/src/Premium/Core/PartialShipmentNotifier.php',
     'Wareferry\\Quivo\\Premium\\Core\\ProductRegistrar' => $baseDir . '/src/Premium/Core/ProductRegistrar.php',
     'Wareferry\\Quivo\\Premium\\Core\\Router' => $baseDir . '/src/Premium/Core/Router.php',
     'Wareferry\\Quivo\\Premium\\Core\\RoutingSettings' => $baseDir . '/src/Premium/Core/RoutingSettings.php',

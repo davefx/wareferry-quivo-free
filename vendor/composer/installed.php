@@ -3,7 +3,7 @@
         'name' => 'davefx/wareferry-for-quivo',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '0df9c30447a39a43cdf2b1c8ceb962ffeaf26be4',
+        'reference' => '0707564267d69ffeabad439744cca69fdd726e4e',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'davefx/wareferry-for-quivo' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '0df9c30447a39a43cdf2b1c8ceb962ffeaf26be4',
+            'reference' => '0707564267d69ffeabad439744cca69fdd726e4e',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
